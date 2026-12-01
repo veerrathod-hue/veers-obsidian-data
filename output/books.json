@@ -1,8 +1,126 @@
 {
-  "lastUpdated": "2026-12-01T00:00:00.000Z",
-  "count": 0,
-  "aktiv": [],
-  "merkliste": [],
+  "lastUpdated": "2026-12-01T14:47:02.821Z",
+  "count": 6,
+  "aktiv": [
+    {
+      "title": "Atomic Habits",
+      "author": [
+        "James Clear"
+      ],
+      "pages": 320,
+      "published": "2018",
+      "cover": "book-covers/atomic-habits-james-clear.jpg",
+      "genre": [
+        "Self-Help",
+        "Productivity"
+      ],
+      "finished": null,
+      "rating": null,
+      "added": "2026-12-01",
+      "status": [
+        "Aktiv"
+      ]
+    },
+    {
+      "title": "Clean Code",
+      "author": [
+        "Robert C. Martin"
+      ],
+      "pages": 464,
+      "published": "2008",
+      "cover": "book-covers/clean-code-robert-martin.jpg",
+      "genre": [
+        "Programming",
+        "Software Engineering"
+      ],
+      "finished": null,
+      "rating": null,
+      "added": "2026-12-01",
+      "status": [
+        "Aktiv"
+      ]
+    }
+  ],
+  "merkliste": [
+    {
+      "title": "Deep Work",
+      "author": [
+        "Cal Newport"
+      ],
+      "pages": 296,
+      "published": "2016",
+      "cover": "book-covers/deep-work-cal-newport.jpg",
+      "genre": [
+        "Productivity",
+        "Non-Fiction"
+      ],
+      "finished": null,
+      "rating": null,
+      "added": "2026-12-01",
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "The Psychology of Money",
+      "author": [
+        "Morgan Housel"
+      ],
+      "pages": 256,
+      "published": "2020",
+      "cover": "book-covers/the-psychology-of-money-morgan-housel.jpg",
+      "genre": [
+        "Finance",
+        "Psychology"
+      ],
+      "finished": null,
+      "rating": null,
+      "added": "2026-12-01",
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Zero to One",
+      "author": [
+        "Peter Thiel",
+        "Blake Masters"
+      ],
+      "pages": 224,
+      "published": "2014",
+      "cover": "book-covers/zero-to-one-peter-thiel.jpg",
+      "genre": [
+        "Startups",
+        "Business"
+      ],
+      "finished": null,
+      "rating": null,
+      "added": "2026-12-01",
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "The Pragmatic Programmer",
+      "author": [
+        "David Thomas",
+        "Andrew Hunt"
+      ],
+      "pages": 352,
+      "published": "2019",
+      "cover": "book-covers/the-pragmatic-programmer-david-thomas.jpg",
+      "genre": [
+        "Programming",
+        "Software Engineering"
+      ],
+      "finished": null,
+      "rating": null,
+      "added": "2026-12-01",
+      "status": [
+        "Merkliste"
+      ]
+    }
+  ],
   "pausiert": [],
   "abgeschlossen": {}
 }

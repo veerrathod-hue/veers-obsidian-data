@@ -1,8 +1,419 @@
 {
-  "lastUpdated": "2026-12-01T00:00:00.000Z",
-  "count": 0,
-  "aktiv": [],
-  "merkliste": [],
+  "lastUpdated": "2026-12-01T14:47:02.823Z",
+  "count": 15,
+  "aktiv": [
+    {
+      "title": "Mr. Robot",
+      "season": 1,
+      "genre": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "director": [
+        "USA Network"
+      ],
+      "rating": null,
+      "imdbScore": 8.3,
+      "cast": [
+        "Rami Malek",
+        "Christian Slater",
+        "Carly Chaikin",
+        "Portia Doubleday",
+        "Martin Wallström"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/211/528026.jpg",
+      "released": "2015-06-24T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": true,
+      "status": [
+        "Aktiv"
+      ]
+    },
+    {
+      "title": "Panchayat",
+      "season": 1,
+      "genre": [
+        "Drama",
+        "Comedy"
+      ],
+      "director": [
+        "Prime Video"
+      ],
+      "rating": null,
+      "imdbScore": 8,
+      "cast": [],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/517/1293627.jpg",
+      "released": "2020-04-03T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": true,
+      "status": [
+        "Aktiv"
+      ]
+    }
+  ],
+  "merkliste": [
+    {
+      "title": "Silicon Valley",
+      "season": 1,
+      "genre": [
+        "Comedy"
+      ],
+      "director": [
+        "HBO"
+      ],
+      "rating": null,
+      "imdbScore": 8.4,
+      "cast": [
+        "Thomas Middleditch",
+        "Martin Starr",
+        "Kumail Nanjiani",
+        "Zach Woods",
+        "Matt Ross"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/215/538434.jpg",
+      "released": "2014-04-06T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Breaking Bad",
+      "season": 1,
+      "genre": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "director": [
+        "AMC"
+      ],
+      "rating": null,
+      "imdbScore": 9.2,
+      "cast": [
+        "Bryan Cranston",
+        "Aaron Paul",
+        "Anna Gunn",
+        "RJ Mitte",
+        "Dean Norris"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253519.jpg",
+      "released": "2008-01-20T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Scam 1992: The Harshad Mehta Story",
+      "season": 1,
+      "genre": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "director": [
+        "SonyLIV"
+      ],
+      "rating": null,
+      "imdbScore": 8,
+      "cast": [
+        "Pratik Gandhi",
+        "Shreya Dhanwanthary",
+        "Anjali Barot",
+        "Nikhil Dwivedi",
+        "Hemant Kher"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/521/1304758.jpg",
+      "released": "2020-10-08T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Kota Factory",
+      "season": 1,
+      "genre": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "director": [
+        "Netflix"
+      ],
+      "rating": null,
+      "imdbScore": 8,
+      "cast": [],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/521/1304802.jpg",
+      "released": "2019-04-16T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Aspirants",
+      "season": 1,
+      "genre": [
+        "Drama"
+      ],
+      "director": [
+        "Prime Video"
+      ],
+      "rating": null,
+      "imdbScore": 8,
+      "cast": [
+        "Naveen Kasturia",
+        "Shivankit Parihar",
+        "Sunny Hinduja",
+        "Abhilash Thapliyal",
+        "Namita Dubey"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/632/1582225.jpg",
+      "released": "2021-04-07T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Mirzapur",
+      "season": 1,
+      "genre": [
+        "Drama",
+        "Action",
+        "Crime"
+      ],
+      "director": [
+        "Prime Video"
+      ],
+      "rating": null,
+      "imdbScore": 7.6,
+      "cast": [],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/619/1549499.jpg",
+      "released": "2018-11-16T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Suits",
+      "season": 1,
+      "genre": [
+        "Drama",
+        "Legal"
+      ],
+      "director": [
+        "USA Network"
+      ],
+      "rating": null,
+      "imdbScore": 8.1,
+      "cast": [
+        "Gabriel Macht",
+        "Rick Hoffman",
+        "Sarah Rafferty",
+        "Patrick J. Adams",
+        "Meghan Markle"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/393/983536.jpg",
+      "released": "2011-06-23T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "The Office",
+      "season": 1,
+      "genre": [
+        "Comedy"
+      ],
+      "director": [
+        "NBC"
+      ],
+      "rating": null,
+      "imdbScore": 8.5,
+      "cast": [
+        "Rainn Wilson",
+        "John Krasinski",
+        "Leslie David Baker",
+        "Phyllis Smith",
+        "Jenna Fischer"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204342.jpg",
+      "released": "2005-03-24T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Brooklyn Nine-Nine",
+      "season": 1,
+      "genre": [
+        "Comedy",
+        "Action",
+        "Crime"
+      ],
+      "director": [
+        "NBC"
+      ],
+      "rating": null,
+      "imdbScore": 8.1,
+      "cast": [
+        "Andy Samberg",
+        "Andre Braugher",
+        "Joe Lo Truglio",
+        "Stephanie Beatriz",
+        "Terry Crews"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007484.jpg",
+      "released": "2013-09-17T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Attack on Titan",
+      "season": 1,
+      "genre": [
+        "Action",
+        "Anime",
+        "Fantasy",
+        "Horror"
+      ],
+      "director": [
+        "NHK"
+      ],
+      "rating": null,
+      "imdbScore": 8.9,
+      "cast": [
+        "Yui Ishikawa",
+        "Yûki Kaji",
+        "Marina Inoue"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/632/1582290.jpg",
+      "released": "2013-04-07T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Death Note",
+      "season": 1,
+      "genre": [
+        "Anime",
+        "Fantasy",
+        "Thriller"
+      ],
+      "director": [
+        "NTV"
+      ],
+      "rating": null,
+      "imdbScore": 8.8,
+      "cast": [
+        "Mamoru Miyano",
+        "Shidō Nakamura",
+        "Kappei Yamaguchi",
+        "Aya Hirano",
+        "Noriko Hidaka"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/499/1249019.jpg",
+      "released": "2006-10-03T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Jujutsu Kaisen",
+      "season": 1,
+      "genre": [
+        "Action",
+        "Anime",
+        "Horror",
+        "Supernatural"
+      ],
+      "director": [
+        "MBS"
+      ],
+      "rating": null,
+      "imdbScore": 7.6,
+      "cast": [
+        "Junya Enoki",
+        "Yūma Uchida",
+        "Yuichi Nakamura",
+        "Asami Seto",
+        "Nobunaga Shimazaki"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/608/1521905.jpg",
+      "released": "2020-10-02T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    },
+    {
+      "title": "Solo Leveling",
+      "season": 1,
+      "genre": [
+        "Action",
+        "Anime",
+        "Fantasy"
+      ],
+      "director": [
+        "Tokyo MX"
+      ],
+      "rating": null,
+      "imdbScore": 8,
+      "cast": [
+        "Taito Ban",
+        "Makoto Furukawa",
+        "Daisuke Hirakawa",
+        "Banjo Ginga",
+        "Haruna Mikawa"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/497/1244908.jpg",
+      "released": "2024-01-06T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-01",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ]
+    }
+  ],
   "pausiert": [],
   "abgeschlossen": {}
 }

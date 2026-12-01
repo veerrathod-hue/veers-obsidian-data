@@ -1,6 +1,64 @@
 {
-  "lastUpdated": "2026-07-02T19:41:25.237Z",
-  "count": 1,
+  "lastUpdated": "2026-12-01T14:47:58.697Z",
+  "count": 12,
+  "Books": [
+    {
+      "thema": "Books",
+      "description": "Why small daily systems beat huge one-off goals.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "Atomic Habits",
+      "slug": "atomic-habits",
+      "content": "## Core Takeaway\n\nGoals set direction, but **systems** decide whether you actually improve. In coding and DSA, showing up for 45 focused minutes every single day beats cramming 10 hours once a week.\n\n### Ideas I Actually Use\n- **Make good habits obvious:** Keep my DSA workspace and problem tracker one shortcut away.\n- **Two-minute rule:** On low-energy days, commit to just reading the problem statement and writing brute-force pseudocode—momentum usually takes over.\n- **Identity over outcomes:** Focus on becoming someone who ships and documents consistently rather than chasing a single metric."
+    },
+    {
+      "thema": "Books",
+      "description": "Writing code for the teammate reading it at 2 AM.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "Clean Code",
+      "slug": "clean-code",
+      "content": "## Why It Matters for Student Builders\n\nIn hackathons and college team projects, speed matters—but messy code slows a team down by day two.\n\n### Rules Worth Remembering\n- **Meaningful names** eliminate half the need for explanatory comments.\n- **Small, single-purpose functions** make debugging API routes and UI state dramatically faster.\n- **Leave the codebase cleaner than you found it:** Small refactors as you go prevent rewrite debt."
+    },
+    {
+      "thema": "Books",
+      "description": "Compounding, patience, and behavior over raw spreadsheets.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "The Psychology of Money",
+      "slug": "the-psychology-of-money",
+      "content": "## Key Reflections\n\nMorgan Housel’s core insight applies far beyond finance: **staying in the game long enough for compounding to work** beats trying to optimize every short-term move.\n\n- **Compounding is quiet:** Most visible results come long after the early boring reps.\n- **Room for error:** Having margin—in time, energy, and finances—lets you take smarter long-term bets."
+    }
+  ],
+  "Music": [
+    {
+      "thema": "Music",
+      "description": "Karan Aujla & Ikky — late-night coding rotation.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "At Peace",
+      "slug": "at-peace",
+      "content": "## Why It’s in Heavy Rotation\n\nKaran Aujla and Ikky rarely miss together. *At Peace* has that clean, unhurried bounce where the beat leaves plenty of space for Aujla’s cadence—ideal for late-night debugging and long walks.\n\n- **Production:** Crisp percussion, minimal clutter, zero wasted bars.\n- **Vibe:** Calm confidence rather than loud hype."
+    },
+    {
+      "thema": "Music",
+      "description": "Cohesive Punjabi hip-hop sequencing from start to finish.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "Making Memories",
+      "slug": "making-memories",
+      "content": "## Album Notes\n\n*Making Memories* proved how cohesive a modern Punjabi project can sound when one producer (Ikky) locks in with one writer across a full record.\n\n### Standout Tracks\n- **Bachke Bachke** — instant energy without feeling forced.\n- **Softly** & **Admirin' You** — melodic replay value that never gets old."
+    },
+    {
+      "thema": "Music",
+      "description": "Not by Chance, Sacrifices, and the Toronto-Punjabi sound.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "Gurinder Gill & The Punjabi Wave",
+      "slug": "gurinder-gill-punjabi-wave",
+      "content": "## Notes on the Sound\n\nProjects like *Not by Chance* and tracks like *Sacrifices* reshaped Punjabi music by pairing moody, synth-driven hip-hop/R&B instrumentals with effortless Punjabi hooks.\n\nIt’s the kind of catalog that works just as well in the gym as it does in the background while building side projects."
+    }
+  ],
   "Personal": [
     {
       "thema": "Personal",
@@ -10,6 +68,53 @@
       "title": "Aujla-Quotes",
       "slug": "aujla-quotes",
       "content": "# The Best Karan Aujla Quotes\n\nHere is a collection of some of the hardest-hitting lines from Karan Aujla, broken down by theme.\n\n### On Hustle & The Come Up\n* **\"Mera pehla pehla kandeya ne pair vaddta. Mera time aaya kalla kalla kanda kaddta.\"** \n  * *Meaning:* At first, the thorns injured my feet. When my time came, I overcame every single obstacle.\n* **\"Eh taan lokan nu hi chaleya ni luck lageya. Mera kinni vaari dharti naal nakk lageya.\"**\n  * *Meaning:* These people think that I've just gotten lucky, but I've been pushed down to the ground many times.\n\n### On Mindset & Principles\n* **\"Assi pitth te ni hikk utte vaar kari da.\"**\n  * *Meaning:* We don't backstab, we attack straight at your chest.\n* **\"Jithe mildi ni mat behas karda ni yaar.\"**\n  * *Meaning:* Where my moral standards aren't met, I don't even engage in discussion.\n\n### On Confidence & Flexing\n* **\"Kalle da hi rohb aa bathera goriye.\"**\n  * *Meaning:* I am confident and carry enough presence all by myself.\n* **\"Jehde fukkre ne muhron ohna de layi fukkri.\"**\n  * *Meaning:* I embarrass people who try to show off to me.\n\n### On God & Staying Grounded\n* **\"Kade socheya ni kinna utte chakke patshah. Khush rehne aa ni jithe saanu rakhe patshah.\"**\n  * *Meaning:* I never thought God would bring me so much success. I am content with wherever God keeps me."
+    },
+    {
+      "thema": "Personal",
+      "description": "Balancing B.Tech CSE, DSA in C++, and shipping web apps.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "First-Year CSE Playbook",
+      "slug": "first-year-cse-playbook",
+      "content": "## How I Split My Time\n\nBeing a first-year Computer Engineering student at K.J. Somaiya School of Engineering means balancing fundamentals with actually shipping real software:\n\n1. **Fundamentals (C++ & DSA):** Consistent problem solving and documenting patterns in [dsa-journey](https://github.com/veerrathod-hue/dsa-journey).\n2. **Building for the Web:** Turning ideas into fast interactive products with React, Next.js, Astro, and Tailwind.\n3. **Hackathons & Community:** Learning fast under deadlines with teammates and building for campus chapters like KJSSE ACM."
+    },
+    {
+      "thema": "Personal",
+      "description": "Lessons from shipping sites and event portals with KJSSE ACM.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "KJSSE ACM Notes",
+      "slug": "kjsce-acm-notes",
+      "content": "## Shipping Campus Software\n\nWorking on student chapter web apps—from the main [kjsce.acm.org](https://kjsce.acm.org) portal to event sites like Artemis and Escape Sequence and recruitment forms—teaches things solo toy projects don't:\n\n- Real users hit edge cases immediately on mobile.\n- Coordinating across design, frontend, and deployment pipelines matters more than clever code.\n- Fast iteration beats over-engineering every time."
+    }
+  ],
+  "Series": [
+    {
+      "thema": "Series",
+      "description": "Authentic terminal realism and unreliable narration.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "Mr. Robot",
+      "slug": "mr-robot",
+      "content": "## Why It Stands Out\n\nMost shows treat hacking like glowing 3D cubes and frantic typing. *Mr. Robot* uses real Linux tools, real social engineering, and treats the tech with respect while keeping the story deeply human.\n\nPlus, the cinematography—framing characters off-center in empty space—gives every scene unmistakable tension."
+    },
+    {
+      "thema": "Series",
+      "description": "Grounded writing, quiet humor, and zero artificial drama.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "Panchayat",
+      "slug": "panchayat",
+      "content": "## Why It Works\n\n*Panchayat* proves you don't need loud twists when your characters feel completely real. Watching Abhishek navigate Phulera while preparing for CAT balances warmth, frustration, and subtle comedy effortlessly."
+    },
+    {
+      "thema": "Series",
+      "description": "Tight pacing, sharp dialogue, and an unforgettable score.",
+      "created": "2026-12-01T00:00:00.000Z",
+      "edited": "2026-12-01T00:00:00.000Z",
+      "title": "Scam 1992",
+      "slug": "scam-1992",
+      "content": "## Notes\n\nOne of the cleanest biographies in Indian streaming—every episode escalates naturally, the financial mechanics are explained without talking down to the audience, and Pratik Gandhi carries every frame."
     }
   ]
 }
