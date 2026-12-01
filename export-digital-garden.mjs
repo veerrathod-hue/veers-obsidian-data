@@ -1,26 +1,23 @@
 #!/usr/bin/env node
 
 import { basename } from "path";
+import { pathToFileURL } from "url";
 import {
     findMarkdownFiles,
     parseMarkdownFile,
-    hasKategorie,
+    hasCategory,
     translateKeys,
     writeOutput,
     getLastUpdated,
 } from "./lib/utils.mjs";
 
-// Map German frontmatter keys to English JSON keys
 const KEY_MAP = {
-    Thema: "thema",
-    description: "description",
-    Hinzugefügt: "created",
-    Bearbeitet: "edited",
+    "Topic|topic|Thema|thema": "thema",
+    "Description|description": "description",
+    "Created|created|Hinzugefügt": "created",
+    "Edited|Updated|edited|updated|Bearbeitet": "edited",
 };
 
-/**
- * Generate a URL-friendly slug from a filename
- */
 function slugify(filename) {
     return filename
         .replace(/\.md$/, "")
@@ -29,17 +26,13 @@ function slugify(filename) {
         .replace(/^-+|-+$/g, "");
 }
 
-/**
- * Extract title from filename (without .md extension)
- */
 function getTitleFromPath(filePath) {
     return basename(filePath, ".md");
 }
 
-async function exportDigitalGarden() {
+export async function exportDigitalGarden() {
     console.log("Exporting Digital Garden notes...");
 
-    // Find all markdown files
     const files = await findMarkdownFiles("**/*.md");
     const notes = [];
 
@@ -47,20 +40,12 @@ async function exportDigitalGarden() {
         try {
             const { data, body } = await parseMarkdownFile(filePath);
 
-            // Skip if not a Digital Garden note or is a template
-            if (!hasKategorie(data, "Digital Garden")) continue;
-            if (filePath.includes("Template")) continue;
+            if (!hasCategory(data, "Digital Garden", "Garden")) continue;
+            if (filePath.includes("Template") || filePath.includes("templates")) continue;
 
-            // Translate keys and clean wikilinks
             const note = translateKeys(data, KEY_MAP);
-
-            // Add title from filename
-            note.title = getTitleFromPath(filePath);
-
-            // Add slug
+            note.title = data.Title || data.title || getTitleFromPath(filePath);
             note.slug = slugify(basename(filePath));
-
-            // Add content (the body of the markdown file)
             note.content = body.trim();
 
             notes.push(note);
@@ -69,19 +54,15 @@ async function exportDigitalGarden() {
         }
     }
 
-    // Group by thema
     const byThema = {};
-
     for (const note of notes) {
         const thema = note.thema || "Uncategorized";
-
         if (!byThema[thema]) {
             byThema[thema] = [];
         }
         byThema[thema].push(note);
     }
 
-    // Sort each thema array by edited date (most recent first)
     const sortByEdited = (a, b) => {
         const aDate = a.edited ? String(a.edited) : "";
         const bDate = b.edited ? String(b.edited) : "";
@@ -95,7 +76,6 @@ async function exportDigitalGarden() {
         byThema[thema].sort(sortByEdited);
     }
 
-    // Sort thema keys alphabetically
     const sortedByThema = {};
     Object.keys(byThema)
         .sort((a, b) => a.localeCompare(b))
@@ -110,15 +90,10 @@ async function exportDigitalGarden() {
     };
 
     const outputPath = await writeOutput("digital-garden.json", output);
-
-    console.log(
-        `  Exported ${notes.length} Digital Garden notes to ${outputPath}`
-    );
-    for (const [thema, themeNotes] of Object.entries(sortedByThema)) {
-        console.log(`    - ${thema}: ${themeNotes.length}`);
-    }
+    console.log(`  Exported ${notes.length} Digital Garden notes to ${outputPath}`);
     return output;
 }
 
-// Run if called directly
-exportDigitalGarden();
+if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {
+    exportDigitalGarden().catch(console.error);
+}
