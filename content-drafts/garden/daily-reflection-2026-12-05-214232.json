@@ -1,0 +1,35 @@
+{
+  "title": "The Intersection of Punjabi Music and Psychology",
+  "description": "Exploring the emotional resonance of Punjabi music and its connection to psychology.",
+  "content": "## Introduction\n\nGrowing up in Mumbai, I was always fascinated by the way Punjabi music could evoke strong emotions in people. But have you ever stopped to think about why this is the case? In this garden note, we'll explore the intersection of Punjabi music and psychology, and how it can help us better understand ourselves and others.\n\n## Today’s recommendations\n\n### Book: The Power of Now\n\nEckhart Tolle — Exploring mindfulness and personal growth, which aligns with Veer's interests in psychology and personal finance.\n\nVerify: Eckhart Tolle biography\n\n### Movie: The Big Sick\n\nMichael Showalter — A heartwarming and thought-provoking film on cultural identity and relationships, resonating with Veer's interest in Punjabi music and Indian stories.\n\nVerify: The Big Sick cast\n\n### Series: The Great British Baking Show\n\nVarious — A soothing and engaging series that explores the intersection of community, creativity, and productivity, aligning with Veer's interests in habits and productivity.\n\nVerify: The Great British Baking Show episodes\n\n### Blog to read: Productivity and Personal Finance for Engineers\n\nVeer's own blog — A practical and informative blog post that reflects Veer's expertise and interests in productivity and personal finance for engineers.\n\nVerify: productivity and personal finance for engineers blog post\n",
+  "recommendations": [
+    {
+      "category": "Book",
+      "title": "The Power of Now",
+      "creator": "Eckhart Tolle",
+      "reason": "Exploring mindfulness and personal growth, which aligns with Veer's interests in psychology and personal finance.",
+      "searchQuery": "Eckhart Tolle biography"
+    },
+    {
+      "category": "Movie",
+      "title": "The Big Sick",
+      "creator": "Michael Showalter",
+      "reason": "A heartwarming and thought-provoking film on cultural identity and relationships, resonating with Veer's interest in Punjabi music and Indian stories.",
+      "searchQuery": "The Big Sick cast"
+    },
+    {
+      "category": "Series",
+      "title": "The Great British Baking Show",
+      "creator": "Various",
+      "reason": "A soothing and engaging series that explores the intersection of community, creativity, and productivity, aligning with Veer's interests in habits and productivity.",
+      "searchQuery": "The Great British Baking Show episodes"
+    },
+    {
+      "category": "Blog to read",
+      "title": "Productivity and Personal Finance for Engineers",
+      "creator": "Veer's own blog",
+      "reason": "A practical and informative blog post that reflects Veer's expertise and interests in productivity and personal finance for engineers.",
+      "searchQuery": "productivity and personal finance for engineers blog post"
+    }
+  ]
+}
