@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01T14:47:58.697Z",
-  "count": 12,
+  "lastUpdated": "2026-12-04T08:29:41.452Z",
+  "count": 13,
   "Books": [
     {
       "thema": "Books",
@@ -115,6 +115,18 @@
       "title": "Scam 1992",
       "slug": "scam-1992",
       "content": "## Notes\n\nOne of the cleanest biographies in Indian streaming—every episode escalates naturally, the financial mechanics are explained without talking down to the audience, and Pratik Gandhi carries every frame."
+    }
+  ],
+  "Philosophy": [
+    {
+      "thema": "Philosophy",
+      "title": "The Power of Reflection in Personal Growth",
+      "slug": "daily-reflection-2026-12-04-082941",
+      "description": "Reflection is a powerful tool for personal growth and development.",
+      "created": "2026-12-04T08:29:41.452Z",
+      "edited": "2026-12-04T08:29:41.452Z",
+      "content": "Reflection is the process of examining our thoughts, feelings, and actions to gain a deeper understanding of ourselves. It's a powerful tool for personal growth and development. By reflecting on our experiences, we can identify patterns, gain new insights, and develop new skills. In this digital garden note, we'll explore the importance of reflection in personal growth and provide tips for incorporating reflection into your daily routine.\n\n## Today’s recommendations\n\n### Book: Sapiens: A Brief History of Humankind\n\nYuval Noah Harari — A comprehensive exploration of human history, culture, and technology, aligning with Veer's interests in AI, accessible language technology, and psychology.\n\nVerify: Sapiens Yuval Noah Harari\n\n### Movie: The Imitation Game\n\nMorten Tyldum — A historical drama about Alan Turing's life, exploring the intersection of computer engineering, AI, and psychology, making it a fitting recommendation for Veer.\n\nVerify: The Imitation Game Alan Turing\n\n### Series: Three-Body Problem\n\nLiu Cixin — A science fiction series exploring the first contact between humans and an alien civilization, delving into AI, astro web development, and the psychological implications of advanced technology, aligning with Veer's interests.\n\nVerify: Three-Body Problem Liu Cixin\n\n### Blog to read: Building a Personal Website with Astro\n\nAstro — A practical guide to building a website with Astro, a full-stack framework that aligns with Veer's interests in full-stack and Astro web development, providing a useful resource for learning in public.\n\nVerify: Astro personal website\n",
+      "aiGenerated": true
     }
   ]
 }
