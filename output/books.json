@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-08T21:30:11.862Z",
-  "count": 7,
+  "count": 6,
   "aktiv": [
     {
       "title": "Atomic Habits",
@@ -42,26 +42,6 @@
     }
   ],
   "merkliste": [
-    {
-      "title": "Designing Data-Intensive Applications",
-      "author": [
-        "Martin Kleppmann"
-      ],
-      "pages": 250,
-      "published": "",
-      "cover": null,
-      "genre": [
-        "Computer Science",
-        "Systems"
-      ],
-      "finished": null,
-      "rating": null,
-      "added": "2026-12-09",
-      "status": [
-        "Merkliste"
-      ],
-      "aiGenerated": true
-    },
     {
       "title": "Deep Work",
       "author": [
