@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T21:30:11.862Z",
-  "count": 16,
+  "lastUpdated": "2026-12-08T22:36:01.189Z",
+  "count": 17,
   "aktiv": [
     {
       "title": "Mr. Robot",
@@ -55,6 +55,31 @@
     }
   ],
   "merkliste": [
+    {
+      "title": "The Family Man",
+      "season": 1,
+      "genre": [
+        "Drama",
+        "Action"
+      ],
+      "director": [
+        "Amazon Prime Video"
+      ],
+      "rating": null,
+      "imdbScore": 6.9,
+      "cast": [
+        "Manoj Bajpayee"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/599/1498893.jpg",
+      "released": "2019-09-20T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-09",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ],
+      "aiGenerated": true
+    },
     {
       "title": "Black Mirror",
       "season": 1,
