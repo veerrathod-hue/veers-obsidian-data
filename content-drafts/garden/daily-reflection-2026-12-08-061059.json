@@ -1,0 +1,35 @@
+{
+  "title": "Embracing the Beauty of Uncertainty",
+  "description": "Exploring the value of embracing uncertainty and the unknown in our lives, and how it can lead to personal growth and self-discovery.",
+  "content": "...\n\n## Today’s recommendations\n\n### Book: Siddhartha\n\nHermann Hesse — Exploration of identity, self-discovery, and the balance between individual desires and societal expectations, resonating with Veer's interests in psychology and personal finance.\n\nVerify: Hesse, Hermann\n\n### Movie: The Lunchbox\n\nRitesh Batra — A poignant exploration of human connection and the power of letters, reflecting Veer's interests in learning in public and accessible language technology.\n\nVerify: Batra, Ritesh\n\n### Series: Punjab Confidential\n\nVivek Garg — A gripping and thought-provoking series that delves into the complexities of power, corruption, and the human condition, aligning with Veer's interests in Indian stories and grounded cinema.\n\nVerify: Garg, Vivek\n\n### Blog to read: Building a Personal Website with Astro\n\n[verify before publishing] — A practical guide for engineers and developers, providing a useful resource for building and maintaining a personal website, resonating with Veer's interests in full-stack development and productivity.\n\nVerify: Astro, Web Development\n",
+  "recommendations": [
+    {
+      "category": "Book",
+      "title": "Siddhartha",
+      "creator": "Hermann Hesse",
+      "reason": "Exploration of identity, self-discovery, and the balance between individual desires and societal expectations, resonating with Veer's interests in psychology and personal finance.",
+      "searchQuery": "Hesse, Hermann"
+    },
+    {
+      "category": "Movie",
+      "title": "The Lunchbox",
+      "creator": "Ritesh Batra",
+      "reason": "A poignant exploration of human connection and the power of letters, reflecting Veer's interests in learning in public and accessible language technology.",
+      "searchQuery": "Batra, Ritesh"
+    },
+    {
+      "category": "Series",
+      "title": "Punjab Confidential",
+      "creator": "Vivek Garg",
+      "reason": "A gripping and thought-provoking series that delves into the complexities of power, corruption, and the human condition, aligning with Veer's interests in Indian stories and grounded cinema.",
+      "searchQuery": "Garg, Vivek"
+    },
+    {
+      "category": "Blog to read",
+      "title": "Building a Personal Website with Astro",
+      "creator": "[verify before publishing]",
+      "reason": "A practical guide for engineers and developers, providing a useful resource for building and maintaining a personal website, resonating with Veer's interests in full-stack development and productivity.",
+      "searchQuery": "Astro, Web Development"
+    }
+  ]
+}
