@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01T14:47:02.823Z",
-  "count": 15,
+  "lastUpdated": "2026-12-08T21:30:11.862Z",
+  "count": 16,
   "aktiv": [
     {
       "title": "Mr. Robot",
@@ -55,6 +55,29 @@
     }
   ],
   "merkliste": [
+    {
+      "title": "Black Mirror",
+      "season": 1,
+      "genre": [
+        "Sci‑Fi",
+        "Drama"
+      ],
+      "director": [
+        "Netflix"
+      ],
+      "rating": null,
+      "imdbScore": 0,
+      "cast": [],
+      "cover": "",
+      "released": "",
+      "finished": null,
+      "added": "2026-12-09",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ],
+      "aiGenerated": true
+    },
     {
       "title": "Silicon Valley",
       "season": 1,
