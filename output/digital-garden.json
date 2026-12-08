@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T20:54:54.552Z",
-  "count": 14,
+  "lastUpdated": "2026-12-08T21:30:11.862Z",
+  "count": 15,
   "Books": [
     {
       "thema": "Books",
@@ -130,6 +130,16 @@
     }
   ],
   "Engineering": [
+    {
+      "thema": "Engineering",
+      "title": "n8n workflow patterns for personal automation",
+      "slug": "n8n-workflow-patterns-for-personal-automation-2026-12-09-213011",
+      "description": "A concise note on the reusable patterns Veer discovered while wiring Telegram seeds to a static site generator.",
+      "created": "2026-12-08T21:30:11.862Z",
+      "edited": "2026-12-08T21:30:11.862Z",
+      "content": "### Core pattern: seed → markdown → repo push\n- **Trigger**: Telegram message matches a simple regex (`/seed (.+)/`).\n- **Action 1**: Parse the payload into a JSON object (`title`, `body`).\n- **Action 2**: Pull the latest commit messages via the GitHub API; map them to a bullet list.\n- **Action 3**: Feed `title`, `body`, and the commit list into a Handlebars template that produces the final markdown file.\n- **Action 4**: Commit the file on a dedicated branch, open a PR, and let CI run content validation.\n\n### Optional: model inference layer\nIf a seed includes a `--ai` flag, route the `body` through a local LLM (Ollama) before templating. Add a timeout node; on breach, switch to a remote lightweight model.\n\n### Cache layer\nStore the last 10 processed seeds in a Redis instance. Before invoking the LLM, check the cache to avoid duplicate work. This reduces latency and saves compute cycles.\n\n### Observations\n- Keeping the workflow declarative (n8n UI) makes it easy to add new branches (e.g., a `music` branch that appends the current ListenBrainz track).\n- The pattern scales: replace the Telegram trigger with a GitHub webhook and you have a CI‑driven blog generator.\n- Monitoring latency at each node highlights where the pipeline stalls, guiding targeted optimisations.\n\nThese snippets form a toolbox I can reuse across personal projects, from daily journaling to generating API docs.",
+      "aiGenerated": true
+    },
     {
       "thema": "Engineering",
       "title": "Debugging Tips",
