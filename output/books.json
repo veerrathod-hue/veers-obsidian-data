@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T21:30:11.862Z",
-  "count": 6,
+  "lastUpdated": "2026-12-08T22:36:01.189Z",
+  "count": 7,
   "aktiv": [
     {
       "title": "Atomic Habits",
@@ -42,6 +42,25 @@
     }
   ],
   "merkliste": [
+    {
+      "title": "The Mythical Man‑Month",
+      "author": [
+        "Frederick P. Brooks Jr."
+      ],
+      "pages": 250,
+      "published": "1974",
+      "cover": "https://covers.openlibrary.org/b/id/6915361-L.jpg",
+      "genre": [
+        "Software Engineering"
+      ],
+      "finished": null,
+      "rating": null,
+      "added": "2026-12-09",
+      "status": [
+        "Merkliste"
+      ],
+      "aiGenerated": true
+    },
     {
       "title": "Deep Work",
       "author": [
