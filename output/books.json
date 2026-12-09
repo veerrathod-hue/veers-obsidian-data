@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T22:36:01.189Z",
-  "count": 7,
+  "lastUpdated": "2026-12-09T19:50:35.883Z",
+  "count": 8,
   "aktiv": [
     {
       "title": "Atomic Habits",
@@ -42,6 +42,26 @@
     }
   ],
   "merkliste": [
+    {
+      "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+      "author": [
+        "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides"
+      ],
+      "pages": 250,
+      "published": "1999",
+      "cover": "https://covers.openlibrary.org/b/id/13750918-L.jpg",
+      "genre": [
+        "Software Engineering",
+        "Design"
+      ],
+      "finished": null,
+      "rating": null,
+      "added": "2026-12-10",
+      "status": [
+        "Merkliste"
+      ],
+      "aiGenerated": true
+    },
     {
       "title": "The Mythical Man‑Month",
       "author": [
