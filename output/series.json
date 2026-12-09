@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T23:02:00.000Z",
-  "count": 16,
+  "lastUpdated": "2026-12-09T19:50:35.883Z",
+  "count": 17,
   "aktiv": [
     {
       "title": "Mr. Robot",
@@ -55,6 +55,29 @@
     }
   ],
   "merkliste": [
+    {
+      "title": "Black Mirror",
+      "season": 1,
+      "genre": [
+        "Sci‑Fi",
+        "Anthology"
+      ],
+      "director": [
+        "Netflix"
+      ],
+      "rating": null,
+      "imdbScore": 8.4,
+      "cast": [],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/564/1411764.jpg",
+      "released": "2011-12-04T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-10",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ],
+      "aiGenerated": true
+    },
     {
       "title": "The Family Man",
       "season": 1,
