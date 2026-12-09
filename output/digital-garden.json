@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T21:30:11.862Z",
-  "count": 15,
+  "lastUpdated": "2026-12-09T19:50:35.883Z",
+  "count": 16,
   "Books": [
     {
       "thema": "Books",
@@ -148,6 +148,18 @@
       "created": "2026-12-08T20:54:54.552Z",
       "edited": "2026-12-08T20:54:54.552Z",
       "content": "Here are some tips for effective debugging:\n\n- Understand the error before diving into the code\n\n- Isolate the issue by narrowing down the code or using debugging tools\n\n- Test changes thoroughly to ensure they resolve the issue and don't introduce new ones",
+      "aiGenerated": true
+    }
+  ],
+  "Notes": [
+    {
+      "thema": "Notes",
+      "title": "WebP fallback strategy for static assets",
+      "slug": "webp-fallback-strategy-for-static-assets-2026-12-10-195035",
+      "description": "A concise reference for handling image format fallbacks in Astro builds.",
+      "created": "2026-12-09T19:50:35.883Z",
+      "edited": "2026-12-09T19:50:35.883Z",
+      "content": "- Generate WebP at build time using `astro:assets` or a custom Vite plugin.\n- Keep original JPEG/PNG as a fallback for browsers that lack WebP support.\n- Use the `<picture>` element:\n  ```html\n  <picture>\n    <source srcset=\"cover.webp\" type=\"image/webp\" />\n    <img src=\"cover.jpg\" alt=\"Cover\" loading=\"lazy\" />\n  </picture>\n  ```\n- Verify the fallback works by disabling WebP in Chrome devtools.\n- Remember to purge unused image variants in the final `dist` folder to keep the bundle lean.",
       "aiGenerated": true
     }
   ]
