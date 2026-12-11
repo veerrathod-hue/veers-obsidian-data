@@ -1,0 +1,35 @@
+{
+  "title": "The River of Code",
+  "description": "A Reflection on Flow and Productivity",
+  "content": "As I sit at my desk, surrounded by the hum of my computer and the glow of the screen, I am reminded of the river that flows through my mind. Like the river, my code flows effortlessly, a symphony of 1s and 0s that dance across the screen. But like the river, it is also a force to be tamed, a power that must be harnessed and directed. In this garden note, I reflect on the concept of flow in coding, and how it relates to the psychology of productivity. What are the key factors that contribute to this flow state? And how can we cultivate it in our own coding practices?\n\n## Today’s recommendations\n\n### Book: The Power of Now\n\nEckhart Tolle — This spiritual guidebook explores the concept of mindfulness and living in the present, aligning with Veer's interests in psychology and personal finance.\n\nVerify: Eckhart Tolle spiritual guidebook\n\n### Blog to read: productivity and personal finance for engineers\n\nVeer — As an engineer and learner in public, Veer can appreciate the practical advice and real-world examples in this blog post, which explores the intersection of productivity and personal finance.\n\nVerify: productivity and personal finance for engineers\n\n### Series: The Office (US)\n\nMichael Schur — Veer's fondness for grounded cinema and Mr. Robot series makes The Office a relatable and humorous choice, offering a behind-the-scenes look at office dynamics.\n\nVerify: The Office US sitcom\n\n### Movie: The Lunchbox\n\nRitesh Batra — This Indian film explores themes of loneliness and human connection, resonating with Veer's interests in Indian stories and grounded cinema.\n\nVerify: The Lunchbox Indian film\n",
+  "recommendations": [
+    {
+      "category": "Book",
+      "title": "The Power of Now",
+      "creator": "Eckhart Tolle",
+      "reason": "This spiritual guidebook explores the concept of mindfulness and living in the present, aligning with Veer's interests in psychology and personal finance.",
+      "searchQuery": "Eckhart Tolle spiritual guidebook"
+    },
+    {
+      "category": "Blog to read",
+      "title": "productivity and personal finance for engineers",
+      "creator": "Veer",
+      "reason": "As an engineer and learner in public, Veer can appreciate the practical advice and real-world examples in this blog post, which explores the intersection of productivity and personal finance.",
+      "searchQuery": "productivity and personal finance for engineers"
+    },
+    {
+      "category": "Series",
+      "title": "The Office (US)",
+      "creator": "Michael Schur",
+      "reason": "Veer's fondness for grounded cinema and Mr. Robot series makes The Office a relatable and humorous choice, offering a behind-the-scenes look at office dynamics.",
+      "searchQuery": "The Office US sitcom"
+    },
+    {
+      "category": "Movie",
+      "title": "The Lunchbox",
+      "creator": "Ritesh Batra",
+      "reason": "This Indian film explores themes of loneliness and human connection, resonating with Veer's interests in Indian stories and grounded cinema.",
+      "searchQuery": "The Lunchbox Indian film"
+    }
+  ]
+}
