@@ -1,0 +1,35 @@
+{
+  "title": "A Digital Garden for Reflection",
+  "description": "A space for quiet contemplation and personal growth",
+  "content": "This digital garden note serves as a space for quiet contemplation and personal growth, inviting reflection on the intersections of technology, psychology, and personal finance.\n\n...\n\n## Today’s recommendations\n\n### Book: The Man Who Knew Infinity\n\nRobert John-Sykes — A biography that explores the intersection of mathematics, culture, and personal growth, particularly relevant to Veer's interests in AI, data structures, and psychology.\n\nVerify: Ramanujan biography\n\n### Movie: The Lunchbox\n\nRitesh Batra — A poignant exploration of human connection and the complexities of personal finance, reflecting Veer's interests in psychology and personal finance.\n\nVerify: The Lunchbox movie\n\n### Series: Pachinko\n\nKwan Shi-Hao — A historical drama that delves into the lives of individuals navigating cultural identity, family, and personal growth, resonating with Veer's interests in Indian stories and psychology.\n\nVerify: Pachinko series\n\n### Blog to read: productivity and personal finance for engineers\n\nVeer — A practical exploration of strategies for managing finances and time, tailored to Veer's background in computer engineering and productivity habits.\n\nVerify: productivity and personal finance\n",
+  "recommendations": [
+    {
+      "category": "Book",
+      "title": "The Man Who Knew Infinity",
+      "creator": "Robert John-Sykes",
+      "reason": "A biography that explores the intersection of mathematics, culture, and personal growth, particularly relevant to Veer's interests in AI, data structures, and psychology.",
+      "searchQuery": "Ramanujan biography"
+    },
+    {
+      "category": "Movie",
+      "title": "The Lunchbox",
+      "creator": "Ritesh Batra",
+      "reason": "A poignant exploration of human connection and the complexities of personal finance, reflecting Veer's interests in psychology and personal finance.",
+      "searchQuery": "The Lunchbox movie"
+    },
+    {
+      "category": "Series",
+      "title": "Pachinko",
+      "creator": "Kwan Shi-Hao",
+      "reason": "A historical drama that delves into the lives of individuals navigating cultural identity, family, and personal growth, resonating with Veer's interests in Indian stories and psychology.",
+      "searchQuery": "Pachinko series"
+    },
+    {
+      "category": "Blog to read",
+      "title": "productivity and personal finance for engineers",
+      "creator": "Veer",
+      "reason": "A practical exploration of strategies for managing finances and time, tailored to Veer's background in computer engineering and productivity habits.",
+      "searchQuery": "productivity and personal finance"
+    }
+  ]
+}
