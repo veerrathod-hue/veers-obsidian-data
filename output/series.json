@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T19:50:35.883Z",
-  "count": 17,
+  "lastUpdated": "2026-12-17T20:17:06.364Z",
+  "count": 18,
   "aktiv": [
     {
       "title": "Mr. Robot",
@@ -55,6 +55,35 @@
     }
   ],
   "merkliste": [
+    {
+      "title": "The Wire",
+      "season": 1,
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "director": [
+        "HBO"
+      ],
+      "rating": null,
+      "imdbScore": 8.9,
+      "cast": [
+        "Lance Reddick",
+        "Sonja Sohn",
+        "Dominic West",
+        "Clarke Peters",
+        "Domenick Lombardozzi"
+      ],
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/504/1260189.jpg",
+      "released": "2002-06-02T00:00:00.000Z",
+      "finished": null,
+      "added": "2026-12-18",
+      "favorite": false,
+      "status": [
+        "Merkliste"
+      ],
+      "aiGenerated": true
+    },
     {
       "title": "Black Mirror",
       "season": 1,
