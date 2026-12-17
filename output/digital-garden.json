@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T19:50:35.883Z",
-  "count": 16,
+  "lastUpdated": "2026-12-17T20:17:06.364Z",
+  "count": 17,
   "Books": [
     {
       "thema": "Books",
@@ -152,6 +152,16 @@
     }
   ],
   "Notes": [
+    {
+      "thema": "Notes",
+      "title": "Static Asset URL Pattern for SSR",
+      "slug": "static-asset-url-pattern-for-ssr-2026-12-18-201706",
+      "description": "A concise pattern for handling images and other static assets in server‑side rendered pages to avoid CSP and 404 issues.",
+      "created": "2026-12-17T20:17:06.364Z",
+      "edited": "2026-12-17T20:17:06.364Z",
+      "content": "**Problem**: SSR pages often embed image URLs that are resolved at build time. When the asset moves or the path changes, the page throws a CSP violation or a 404.\n\n**Solution pattern**:\n1. Store images in a version‑controlled `static/` folder.\n2. During the build step, generate a hash‑based filename (e.g., `logo.abc123.svg`).\n3. Replace any inline URLs with a reference to the generated file using a helper function (`assetUrl('logo.svg')`).\n4. Add a CSP fallback that rewrites unknown URLs to a CDN mirror.\n\n**Why it works**: The hash guarantees cache busting, the helper abstracts path changes, and the CSP fallback prevents the page from breaking in production. I applied this in the recent `fix(postcards): use static asset URL…` commit, and the SSR page now loads the developer‑coffee illustration without a CSP error.\n\n**Takeaway**: Treat static assets as code—version them, hash them, and provide a deterministic lookup. This keeps the build pipeline clean and the runtime resilient.",
+      "aiGenerated": true
+    },
     {
       "thema": "Notes",
       "title": "WebP fallback strategy for static assets",
