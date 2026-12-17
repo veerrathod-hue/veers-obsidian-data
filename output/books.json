@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T19:50:35.883Z",
-  "count": 8,
+  "lastUpdated": "2026-12-17T20:17:06.364Z",
+  "count": 9,
   "aktiv": [
     {
       "title": "Atomic Habits",
@@ -42,6 +42,26 @@
     }
   ],
   "merkliste": [
+    {
+      "title": "Thinking, Fast and Slow",
+      "author": [
+        "Daniel Kahneman"
+      ],
+      "pages": 250,
+      "published": "2011",
+      "cover": "https://covers.openlibrary.org/b/id/13290711-L.jpg",
+      "genre": [
+        "Psychology",
+        "Behavioral Economics"
+      ],
+      "finished": null,
+      "rating": null,
+      "added": "2026-12-18",
+      "status": [
+        "Merkliste"
+      ],
+      "aiGenerated": true
+    },
     {
       "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
       "author": [
