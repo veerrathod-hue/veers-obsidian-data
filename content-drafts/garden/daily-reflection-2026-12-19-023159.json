@@ -1,0 +1,35 @@
+{
+  "title": "The Intersection of Technology and Humanity",
+  "description": "Exploring the boundaries between technology and human experience",
+  "content": "As we continue to develop and deploy technologies like AI and Astro, it's essential to consider their impact on our humanity. In this digital garden note, we'll examine the intersection of technology and humanity, exploring the ways in which these fields intersect and influence one another.\n\n## Today’s recommendations\n\n### Book: Sapiens: A Brief History of Humankind\n\nYuval Noah Harari — A historical analysis of the human species that offers a fresh perspective on our shared past and its impact on our present and future.\n\nVerify: useful verification search\n\n### Movie: The Lunchbox\n\nRitesh Batra — A poignant and introspective film about the unlikely friendship between two strangers connected by a shared lunchbox, exploring themes of loneliness and human connection.\n\nVerify: useful verification search\n\n### Series: The Office (US)\n\nGreg Daniels — A mockumentary-style sitcom that offers a humorous and relatable portrayal of office life, exploring the complexities of human relationships and workplace dynamics.\n\nVerify: useful verification search\n\n### Blog to read: Building a Static Site with Jekyll and GitHub Pages\n\nDigitalOcean — A practical guide to setting up a static site using Jekyll and GitHub Pages, offering insights into the benefits and best practices of this popular tech stack.\n\nVerify: useful verification search\n",
+  "recommendations": [
+    {
+      "category": "Book",
+      "title": "Sapiens: A Brief History of Humankind",
+      "creator": "Yuval Noah Harari",
+      "reason": "A historical analysis of the human species that offers a fresh perspective on our shared past and its impact on our present and future.",
+      "searchQuery": "useful verification search"
+    },
+    {
+      "category": "Movie",
+      "title": "The Lunchbox",
+      "creator": "Ritesh Batra",
+      "reason": "A poignant and introspective film about the unlikely friendship between two strangers connected by a shared lunchbox, exploring themes of loneliness and human connection.",
+      "searchQuery": "useful verification search"
+    },
+    {
+      "category": "Series",
+      "title": "The Office (US)",
+      "creator": "Greg Daniels",
+      "reason": "A mockumentary-style sitcom that offers a humorous and relatable portrayal of office life, exploring the complexities of human relationships and workplace dynamics.",
+      "searchQuery": "useful verification search"
+    },
+    {
+      "category": "Blog to read",
+      "title": "Building a Static Site with Jekyll and GitHub Pages",
+      "creator": "DigitalOcean",
+      "reason": "A practical guide to setting up a static site using Jekyll and GitHub Pages, offering insights into the benefits and best practices of this popular tech stack.",
+      "searchQuery": "useful verification search"
+    }
+  ]
+}
